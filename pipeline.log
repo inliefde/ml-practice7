@@ -1,0 +1,4 @@
+2026-05-02 21:21:03,015 - INFO - Starting batch prediction pipeline run.
+2026-05-02 21:21:04,039 - INFO - Found 20 unprocessed records. Generating predictions...
+2026-05-02 21:21:04,044 - INFO - Successfully processed 20 records and saved predictions.
+2026-05-02 21:21:04,044 - INFO - Pipeline run completed.
